@@ -11,7 +11,7 @@
 </p>
 
 Fala dev! Meu nome é **Caio**, tenho 19 anos e sou desenvolvedor de software e UX/UI!<br/>
-Trabalho a mais de quatro anos como **engenheiro de software**. Trabalho criando, transformando e desenvolvendo interfaces, marcas e experiências digitais, unindo design, código e UX/UI para construir produtos funcionais, consistentes e muito bem pensados.
+Emprego há mais de quatro anos como **engenheiro de software**. Trabalho criando, transformando e desenvolvendo interfaces, marcas e experiências digitais, unindo design, código e UX/UI para construir produtos funcionais, consistentes e muito bem pensados.
 
 Atualmente foco no ecossistema Full-Stack moderno, trabalhando com **Java**, **Node.js**, **React**, **Next.js** e **TypeScript**, além de estudar arquitetura, performance e **boas práticas de segurança.**
 Acredito que bons produtos nascem do equilíbrio entre **criatividade, técnica** e **empatia pelo usuário.**
@@ -146,12 +146,12 @@ I believe that great products stem from a balance of **creativity, technical ski
 <p>
     <img 
         align="left" 
-        alt="GitHub Stats" 
+        alt="GitHub Stats - Estatísticas base" 
         height="200"
         src="https://github-readme-stats.vercel.app/api?username=caiothedev&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true&locale=pt-br"
     />
     <img 
-        alt="GitHub Stats" 
+        alt="GitHub Stats - Linguagens mais usadas" 
         height="200"
         src="https://github-readme-stats.vercel.app/api/top-langs/?username=caiothedev&theme=tokyonight&include_all_commits=true&hide_border=true&locale=pt-br"/>
 </p>
