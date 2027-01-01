@@ -10,8 +10,8 @@
     <a href="https://x.com/caioba2007" target="_blank" rel="noopener"><img alt="X" title="X" src="https://custom-icon-badges.demolab.com/badge/X-000000.svg?logo=x&logoColor=white" height="25" /></a>
 </p>
 
-Fala dev! Meu nome é **Caio**, tenho 19 anos e sou desenvolvedor de software e UX/UI!<br/>
-Emprego há mais de quatro anos como **engenheiro de software**. Trabalho criando, transformando e desenvolvendo interfaces, marcas e experiências digitais, unindo design, código e UX/UI para construir produtos funcionais, consistentes e muito bem pensados.
+Fala rapaziada! Meu nome é **Caio**, tenho 19 anos e sou desenvolvedor de software e UX/UI!<br/>
+Atuo há mais de quatro anos como **engenheiro de software**. Trabalho criando, transformando e desenvolvendo interfaces, marcas e experiências digitais, unindo design, código e UX/UI para construir produtos funcionais, consistentes e muito bem pensados.
 
 Atualmente foco no ecossistema Full-Stack moderno, trabalhando com **Java**, **Node.js**, **React**, **Next.js** e **TypeScript**, além de estudar arquitetura, performance e **boas práticas de segurança.**
 Acredito que bons produtos nascem do equilíbrio entre **criatividade, técnica** e **empatia pelo usuário.**
@@ -143,9 +143,8 @@ I believe that great products stem from a balance of **creativity, technical ski
 
 ### Estatísticas
 
-<p>
+<p align="left">
     <img 
-        align="left" 
         alt="GitHub Stats - Estatísticas base" 
         height="200"
         src="https://github-readme-stats.vercel.app/api?username=caiothedev&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true&locale=pt-br"
